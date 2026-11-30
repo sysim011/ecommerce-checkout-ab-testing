@@ -1,6 +1,7 @@
 .venv/
+.venv_new/
+.venv_clean/
 __pycache__/
 .ipynb_checkpoints/
 .vscode/
 .env
-data/
