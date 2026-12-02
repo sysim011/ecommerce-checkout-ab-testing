@@ -1,4 +1,4 @@
-# E-commerce Checkout Optimization | A/B Testing & Product Analytics
+## E-commerce Checkout Optimization | A/B Testing & Product Analytics
 
 ## 1. Project overview
 
